@@ -1,0 +1,13 @@
+{
+  "name": "unidiastech-cypress-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Suíte E2E Cypress para o desafio técnico UniDiasTech usando SauceDemo.",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^15.0.0"
+  }
+}
